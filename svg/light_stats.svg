@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="495px" font-size="25px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="635px" font-size="25px">
 <style>
 @font-face {
 src: local('Consolas'), local('Consolas Bold');
@@ -15,18 +15,22 @@ size-adjust: 109%;
 .cc {fill: #e1bee7;}
 text, tspan {white-space: pre;}
 </style>
-<rect width="985px" height="510px" fill="#faf5ff" rx="15"/>
+<rect width="985px" height="635px" fill="#faf5ff" rx="15"/>
 <text x="50" y="75" fill="#2d2640">
 <tspan x="50" y="75">smehars</tspan> -—————————————————————————————————————————————————-
 <tspan x="50" y="110" class="cc">. </tspan><tspan class="key">university</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Simon Fraser University</tspan>
-<tspan x="50" y="145" class="cc">. </tspan><tspan class="key">languages</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">C++/C, Python, Javascript, Java, HTML/CSS</tspan>
-<tspan x="50" y="180" class="cc">. </tspan><tspan class="key">dev tools</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Docker, GCR, AWS, Linux/Unix</tspan>
-<tspan x="50" y="230">contact me:</tspan> -—————————————————————————————————————————————-
-<tspan x="50" y="265" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">meharsaini@hotmail.com</tspan>
-<tspan x="50" y="300" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">smeharsaini</tspan>
-<tspan x="50" y="335" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">leftslipper</tspan>
-<tspan x="50" y="385">GitHub stats</tspan> -————————————————————————————————————————————-
-<tspan x="50" y="420" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commits_dots">. </tspan><tspan class="value" id="commits">547</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc" id="stars_dots"> .... </tspan><tspan class="value" id="stars">2</tspan> | <tspan class="key">PRs</tspan>:<tspan class="cc" id="prs_dots"> ... </tspan><tspan class="value" id="prs">49</tspan>
-<tspan x="50" y="455" class="cc">. </tspan><tspan class="key">Issues</tspan>:<tspan class="cc" id="issues_dots"> ... </tspan><tspan class="value" id="issues">23</tspan> | <tspan class="key">Contributions</tspan>:<tspan class="cc" id="contribs_dots"></tspan><tspan class="value" id="contribs">626</tspan> | <tspan class="key">Repos</tspan>:<tspan class="cc" id="repos_contrib_dots"></tspan><tspan class="value" id="repos_contrib">25</tspan>
+<tspan x="50" y="145" class="cc">. </tspan><tspan class="key">program</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Software Systems, grad Apr 2028</tspan>
+<tspan x="50" y="180" class="cc">. </tspan><tspan class="key">languages</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">C/C++, Python, JavaScript, Java, HTML/CSS</tspan>
+<tspan x="50" y="215" class="cc">. </tspan><tspan class="key">frameworks</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">Node.js, Express, React, PostgreSQL</tspan>
+<tspan x="50" y="250" class="cc">. </tspan><tspan class="key">dev tools</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Docker, AWS, GCP, GitHub Actions, Linux</tspan>
+<tspan x="50" y="285" class="cc">. </tspan><tspan class="key">leadership</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">SSSS President, SystemsHacks 2027 Chair</tspan>
+<tspan x="50" y="320" class="cc">. </tspan><tspan class="key">looking for</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">Spring/Summer 2027 swe internship</tspan>
+<tspan x="50" y="370">contact me:</tspan> -—————————————————————————————————————————————-
+<tspan x="50" y="405" class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">meharsaini@hotmail.com</tspan>
+<tspan x="50" y="440" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">smeharsaini</tspan>
+<tspan x="50" y="475" class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">leftslipper</tspan>
+<tspan x="50" y="525">GitHub stats</tspan> -————————————————————————————————————————————-
+<tspan x="50" y="560" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commits_dots">. </tspan><tspan class="value" id="commits">547</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc" id="stars_dots"> .... </tspan><tspan class="value" id="stars">2</tspan> | <tspan class="key">PRs</tspan>:<tspan class="cc" id="prs_dots"> ... </tspan><tspan class="value" id="prs">49</tspan>
+<tspan x="50" y="595" class="cc">. </tspan><tspan class="key">Issues</tspan>:<tspan class="cc" id="issues_dots"> ... </tspan><tspan class="value" id="issues">23</tspan> | <tspan class="key">Contributions (1y)</tspan>:<tspan class="cc" id="contribs_dots"> </tspan><tspan class="value" id="contribs">626</tspan> | <tspan class="key">Repos</tspan>:<tspan class="cc" id="repos_contrib_dots"> </tspan><tspan class="value" id="repos_contrib">25</tspan>
 </text>
 </svg>

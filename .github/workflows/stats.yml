@@ -1,8 +1,5 @@
 name: update readme stats
 on:
-    push: # triggers the workflow on push to main branch
-        branches:
-            - main
     schedule: # triggers the workflow on a weekly schedule
         - cron: '0 8 * * 0' # runs every week at 8am ust/ midnight pst on Sunday
     workflow_dispatch: # allows me to manually trigger the workflow
@@ -32,9 +29,9 @@ jobs:
               run: python src/stats.py
             - name: commit and push
               run: |-
-                git add .
-                git diff
+                git add svg cache
+                git diff --cached
                 git config --local user.email "action@github.com"
                 git config --local user.name "GitHub Action"
-                git commit -m "updated README" || echo "No changes to commit"
+                git commit -m "update stats" || echo "No changes to commit"
                 git push
